@@ -1,24 +1,24 @@
 class VNameGenerator < Formula
   desc "A short, v-starting name generator compatible with cli, ntfy, etc..."
-  homepage "https://github.com/000volk000/v_name_generator"
+  homepage "https://github.com/Vukio-dev/v_name_generator"
   version "1.3.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/000volk000/v_name_generator/releases/download/v1.3.1/v_name_generator-aarch64-apple-darwin.tar.xz"
+      url "https://github.com/Vukio-dev/v_name_generator/releases/download/v1.3.1/v_name_generator-aarch64-apple-darwin.tar.xz"
       sha256 "2734620ed2b4aef7d1714dbf936b7cfa03945c244c4d9655ef8d39d634459c88"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/000volk000/v_name_generator/releases/download/v1.3.1/v_name_generator-x86_64-apple-darwin.tar.xz"
+      url "https://github.com/Vukio-dev/v_name_generator/releases/download/v1.3.1/v_name_generator-x86_64-apple-darwin.tar.xz"
       sha256 "97f0ac6ccad484e1e6d6d7b0c7f481a41ffe6589f87471c00958242ae6c3d021"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/000volk000/v_name_generator/releases/download/v1.3.1/v_name_generator-aarch64-unknown-linux-gnu.tar.xz"
+      url "https://github.com/Vukio-dev/v_name_generator/releases/download/v1.3.1/v_name_generator-aarch64-unknown-linux-gnu.tar.xz"
       sha256 "2dc0f8f354994d8c811a0f0564c7dada8458c395823036b569236f232a679982"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/000volk000/v_name_generator/releases/download/v1.3.1/v_name_generator-x86_64-unknown-linux-gnu.tar.xz"
+      url "https://github.com/Vukio-dev/v_name_generator/releases/download/v1.3.1/v_name_generator-x86_64-unknown-linux-gnu.tar.xz"
       sha256 "123ca74cd5e246e0ec9953f23748d354aeedcd6a3beb733761ee172fe0e5378e"
     end
   end
